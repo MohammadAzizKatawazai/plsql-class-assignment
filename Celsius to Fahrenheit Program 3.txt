@@ -1,0 +1,14 @@
+declare
+declare
+celsius number;
+fahrenheit number;
+
+begin
+celsius := &Enter_Celsius_Value;
+
+fahrenheit := (9/5 * celsius) + 32;
+
+dbms_output.put_line('Temperature in Fahrenheit is : ' || fahrenheit);
+
+end;
+/

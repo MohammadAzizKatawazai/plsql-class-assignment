@@ -1,0 +1,16 @@
+declare
+declare
+length_value number;
+width_value number;
+total_area number;
+
+begin
+length_value := &Enter_Length;
+width_value := &Enter_Width;
+
+total_area := (length_value * width_value);
+
+dbms_output.put_line('Total Rectangle Area is : ' || total_area);
+
+end;
+/

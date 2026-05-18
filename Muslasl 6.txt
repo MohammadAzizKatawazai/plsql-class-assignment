@@ -1,0 +1,9 @@
+declare
+Z value;
+Sum_of value;
+begin
+n :=&Enter_NO;
+Sum_of :=(Z*Z+Z)/3;
+dbms_output.put_line('Musalsal = '||Sum_of);
+end;
+/

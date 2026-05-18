@@ -1,0 +1,25 @@
+DECLARE    
+
+   
+units NUMBER; 
+bill NUMBER;
+
+BEGIN   
+
+units := &Enter_Total_Units;
+
+IF units <= 100 THEN  
+    bill := units * 6; 
+
+ELSIF units <= 200 THEN 
+    bill := (100 * 6) + ((units - 100) * 9);  
+
+ELSE      
+    bill := (100 * 6) + (100 * 9) + ((units - 200) * 12);    
+
+END IF;    
+
+DBMS_OUTPUT.PUT_LINE('Your Total Electricity Bill is : ' || bill);
+
+END;
+/

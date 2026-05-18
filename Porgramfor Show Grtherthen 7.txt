@@ -1,0 +1,17 @@
+declare
+x value;
+y value;
+z value;
+begin
+a :=&Enter_value_1;
+b :=&Enter_value_2;
+c :=&Enter_value_3;
+if x<y and x<z then
+dbms_output.put_line('x is less then');
+elsif y<x and y<z then
+ dbms_output.put_line('y is less then');
+else 
+dbms_output.put_line('z is less then');
+end if;
+end;
+/

@@ -1,0 +1,24 @@
+declare
+x value;
+y value;
+op char(1);
+output value;
+begin
+x :=&Enter_value1;
+y :=&Enter_value2;
+op :='&Enter_action';
+if op ='+' then
+output :=(x+y);
+dbms_output.put_line('The sum of '||output);
+elsif op='-' then
+output :=(x-y);
+dbms_output.put_line('The sub of '||output);
+elsif op='*' then
+output :=(x*y);
+dbms_output.put_line('The multi of '||output);
+elsif op='/' then
+output :=(x/y);
+dbms_output.put_line('The Div of '||output);
+end if;
+end;
+/

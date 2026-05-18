@@ -1,0 +1,9 @@
+Declare
+x value;
+y value;
+begin
+a :=&Enter_the_number_for x;
+y :=x*x;
+dbms_output.put_line('The sequer of x is = '||y);
+end;
+/

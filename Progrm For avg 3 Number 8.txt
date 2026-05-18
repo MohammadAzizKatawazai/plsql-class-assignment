@@ -1,0 +1,13 @@
+declare
+x value;
+y value;
+z value;
+Average_of value;
+begin
+x :=&Enter_value1;
+y :=&Enter_value2;
+z :=&Enter_value3;
+averageof :=(x+y+z)/5;
+dbms_output.put_line('The Avgrage of three values : '||Average_of);
+end;
+/

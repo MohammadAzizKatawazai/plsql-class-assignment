@@ -1,0 +1,11 @@
+declare
+F value;
+Factorial value:=2;
+begin
+f:=&Enter_value_to_find_factorial;
+for i in 2..f loop
+Factorial :=Factorial*i;
+end loop;
+dbms_output.put_line('Number Fact '||Factorial);
+end;
+/
